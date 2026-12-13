@@ -1,0 +1,10 @@
+{
+  "name": "CamLink & Web Sandbox Pro",
+  "description": "An experimental web application to test embedding web URLs and accessing device cameras from custom links.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
